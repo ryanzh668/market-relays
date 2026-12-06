@@ -229,8 +229,8 @@
 "sha256": "9c464fbcc6fa83eaf197eb4badfb68ebf696de42785be38f933f18270a6630c1"
 },
 "binance/funding/2026-12-06.jsonl": {
-"lines": 9314,
-"sha256": "1bfe609a83d5a046b0d566544ddf055b1b26f899b99c2a45ac0a70547b80f630"
+"lines": 13334,
+"sha256": "8c5b19aa424d02f13b7c8404a9f56b5ddd77aa966579fb336894c72081e931a6"
 },
 "binance/pool/2026-10-10.jsonl": {
 "lines": 400,
@@ -693,12 +693,12 @@
 "sha256": "c434de7c8b406eae91e68d4112e9012cb3c6991fe5a208f7e78661909cbe6501"
 },
 "binance/snapshots/2026-12-06.jsonl": {
-"lines": 1124,
-"sha256": "a8de66d57975ab263a3e58bc374a28e3c2c40b50fbb902b1a3d0563f64490430"
+"lines": 1686,
+"sha256": "a8e52d8164223200fab76c832c42456bb23939dd167d05fb8f2355d8e2656431"
 },
 "bybit/error.jsonl": {
-"lines": 177,
-"sha256": "0c52be40270b4caf28e11f445c713a35ece89274d38a1d91f8f73fd70ed0dc7a"
+"lines": 178,
+"sha256": "8c6937d82cb5a7c7a2632e2c91a71cd1167424c79dfd0220c14a94bd5f269667"
 },
 "deribit/basis/2026-10-10.jsonl": {
 "lines": 96,
@@ -929,8 +929,8 @@
 "sha256": "a19f0852d3784d530536b72541463dde3f6e30136716fa583a0d1ddd92425c75"
 },
 "deribit/basis/2026-12-06.jsonl": {
-"lines": 48,
-"sha256": "7356a06b2a0fa3a8445b4ed5d5e4f630b864ead44d39a5affae856f0cb6cfd77"
+"lines": 72,
+"sha256": "9e70c8faae2af6fe462454fec0904760fe0996bfa7eabd86542fe87d7be5d886"
 },
 "hyperliquid/backfill/funding/0G.jsonl.gz": {
 "lines": 354,
@@ -3737,8 +3737,8 @@
 "sha256": "b81fb741b7c66fc6e8b883eb4cd364e6d843d2b5c13d425d2b7cee246edf15b8"
 },
 "hyperliquid/funding/2026-12-06.jsonl": {
-"lines": 1110,
-"sha256": "48b30c1494700745e9898bc77a4aadd744279a05793cbf16592c8103dee175af"
+"lines": 1668,
+"sha256": "5d16271112da9b19ebf1e5c9b2019319e0e1407d738f0192b0742b9b19ccc45c"
 },
 "hyperliquid/pool/2026-10-10.jsonl": {
 "lines": 78,
@@ -4201,8 +4201,8 @@
 "sha256": "41a6da7e3947e906dca31d97f25e4aed45d739c2ab822acc6c9d2adc8dc98025"
 },
 "hyperliquid/snapshots/2026-12-06.jsonl": {
-"lines": 358,
-"sha256": "9500105011007d8aa8ec9b6108396fd59cf19fb6cc9d161d55e94ac3b069739e"
+"lines": 537,
+"sha256": "c66ee5ad815f50bb5ec958be159247c532fa30e02fde7743362190a758cc4ddf"
 },
 "okx/basis/2026-10-10.jsonl": {
 "lines": 48,
@@ -4433,8 +4433,8 @@
 "sha256": "98959a42e175c4510f8ccf7a9922f9ce0d3f3b618e598b7fa9bd1323e0461ddc"
 },
 "okx/basis/2026-12-06.jsonl": {
-"lines": 24,
-"sha256": "fd3b11eefefac08f021300730bfe09333feecc158481b1a92ceabb233a0bf9f1"
+"lines": 36,
+"sha256": "3746a1b279cc12acdc7ea1ce945698bbf3e28910d3249eb4d287632ea34273b4"
 },
 "okx/funding/2026-10-10.jsonl": {
 "lines": 15520,
@@ -4665,8 +4665,8 @@
 "sha256": "2a14892ba15e23e85f090613f22bbed03a00129ed65dd5358b98a1590442f512"
 },
 "okx/funding/2026-12-06.jsonl": {
-"lines": 8694,
-"sha256": "8bb09b70225a3a3a8e15d2e9ad91aec43ff1e0c628b5c248075106a9efe105c5"
+"lines": 13044,
+"sha256": "351b61415fb88802ccaa7939c9833c89f20636c5f12bad972f1171f2b9cefab6"
 },
 "okx/pool/2026-10-10.jsonl": {
 "lines": 220,
@@ -5129,12 +5129,12 @@
 "sha256": "bd7596e6e6bd68774277a3043c8742bae7ce8d5970b2a41169086a2187e730c4"
 },
 "okx/snapshots/2026-12-06.jsonl": {
-"lines": 1088,
-"sha256": "c97f28ad7ba9ecd9d83a389abdf985c5980b0400f4f02575abcbdf7588c513e2"
+"lines": 1632,
+"sha256": "2e4e4b831a4e113a5b3e11ab40ae1deb92707c13926d7988aee3e2a4bef0f0f0"
 },
 "probe_log.jsonl": {
-"lines": 179,
-"sha256": "4d651a19ee65131727effca226b91f7eb8a6d019beb9ab8c03cadfb68e4ef416"
+"lines": 180,
+"sha256": "fab3d5d9db548c089f6f5957a5af1bde3aadfde33917be81250192dbe31d01cf"
 }
 }
 }
