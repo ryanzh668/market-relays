@@ -2990,5 +2990,9 @@
  {
   "date": "2026-12-10",
   "total_net_flow_usd_m": -40.8
+ },
+ {
+  "date": "2026-12-11",
+  "total_net_flow_usd_m": -197.2
  }
 ]
