@@ -8248,5 +8248,27 @@
   "market": "MICRO BITCOIN - CHICAGO MERCANTILE EXCHANGE",
   "open_interest": 49598,
   "report_date": "2026-12-16"
+ },
+ {
+  "asset_mgr_long": 3952,
+  "asset_mgr_short": 2066,
+  "dealer_long": 5182,
+  "dealer_short": 1392,
+  "lev_money_long": 4237,
+  "lev_money_short": 9510,
+  "market": "BITCOIN - CHICAGO MERCANTILE EXCHANGE",
+  "open_interest": 17633,
+  "report_date": "2026-12-21"
+ },
+ {
+  "asset_mgr_long": 560,
+  "asset_mgr_short": 2722,
+  "dealer_long": 1672,
+  "dealer_short": 2464,
+  "lev_money_long": 30791,
+  "lev_money_short": 34437,
+  "market": "MICRO BITCOIN - CHICAGO MERCANTILE EXCHANGE",
+  "open_interest": 50216,
+  "report_date": "2026-12-21"
  }
 ]
