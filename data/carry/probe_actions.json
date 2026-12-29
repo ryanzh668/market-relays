@@ -1,5 +1,5 @@
 {
- "probed_at": "2026-12-28T18:48:32Z",
+ "probed_at": "2026-12-29T02:52:07Z",
  "where": "actions",
  "results": [
   {
@@ -7,7 +7,7 @@
    "err": null,
    "bytes": null,
    "head": "{\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact custom",
-   "ms": 132,
+   "ms": 210,
    "src": "binance",
    "route": "fapi.binance.com premiumIndex",
    "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT"
@@ -17,7 +17,7 @@
    "err": null,
    "bytes": null,
    "head": "{\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact custom",
-   "ms": 44,
+   "ms": 99,
    "src": "binance",
    "route": "fapi.binance.com fundingRate",
    "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&limit=5"
@@ -27,7 +27,7 @@
    "err": null,
    "bytes": 0,
    "head": "",
-   "ms": 688,
+   "ms": 675,
    "src": "binance",
    "route": "fapi1.binance.com premiumIndex",
    "url": "https://fapi1.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT"
@@ -37,7 +37,7 @@
    "err": null,
    "bytes": 0,
    "head": "",
-   "ms": 525,
+   "ms": 529,
    "src": "binance",
    "route": "fapi2.binance.com premiumIndex",
    "url": "https://fapi2.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT"
@@ -47,7 +47,7 @@
    "err": null,
    "bytes": 0,
    "head": "",
-   "ms": 554,
+   "ms": 586,
    "src": "binance",
    "route": "fapi3.binance.com premiumIndex",
    "url": "https://fapi3.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT"
@@ -56,8 +56,8 @@
    "http": 200,
    "err": null,
    "bytes": 231,
-   "head": "{\"symbol\":\"BTCUSDT\",\"markPrice\":\"48528.40000000\",\"indexPrice\":\"48549.48978261\",\"estimatedSettlePrice\":\"48571.21580571\",\"lastFundingRate\":\"0.00004494\",\"interestR",
-   "ms": 227,
+   "head": "{\"symbol\":\"BTCUSDT\",\"markPrice\":\"48870.00000000\",\"indexPrice\":\"48887.36875000\",\"estimatedSettlePrice\":\"48958.96814121\",\"lastFundingRate\":\"0.00002390\",\"interestR",
+   "ms": 210,
    "src": "binance",
    "route": "www.binance.com/fapi premiumIndex",
    "url": "https://www.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT"
@@ -67,7 +67,7 @@
    "err": null,
    "bytes": null,
    "head": "{\"code\":\"000002\",\"message\":\"illegal parameter\",\"messageDetail\":null,\"data\":null,\"success\":false}",
-   "ms": 212,
+   "ms": 203,
    "src": "binance",
    "route": "www.binance.com bapi fundingRate",
    "url": "https://www.binance.com/bapi/futures/v1/public/future/common/get-funding-rate-history?symbol=BTCUSDT"
@@ -77,7 +77,7 @@
    "err": null,
    "bytes": null,
    "head": "{\n  \"code\": 0,\n  \"msg\": \"Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact custom",
-   "ms": 230,
+   "ms": 220,
    "src": "binance",
    "route": "api-gcp.binance.com spot ping",
    "url": "https://api-gcp.binance.com/api/v3/ping"
@@ -86,8 +86,8 @@
    "http": 200,
    "err": null,
    "bytes": 45,
-   "head": "{\"symbol\":\"BTCUSDT\",\"price\":\"48544.86000000\"}",
-   "ms": 625,
+   "head": "{\"symbol\":\"BTCUSDT\",\"price\":\"48886.33000000\"}",
+   "ms": 542,
    "src": "binance",
    "route": "data-api.binance.vision spot ticker",
    "url": "https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT"
@@ -97,7 +97,7 @@
    "err": null,
    "bytes": 941,
    "head": "zip",
-   "ms": 604,
+   "ms": 246,
    "src": "binance",
    "route": "data.binance.vision fundingRate zip",
    "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-09.zip"
@@ -107,7 +107,7 @@
    "err": null,
    "bytes": 20590,
    "head": "zip",
-   "ms": 541,
+   "ms": 255,
    "src": "binance",
    "route": "data.binance.vision markPriceKlines zip",
    "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2025-09.zip"
@@ -117,7 +117,7 @@
    "err": null,
    "bytes": 2,
    "head": "{}",
-   "ms": 632,
+   "ms": 591,
    "src": "binance",
    "route": "fapi.binance.us (US 站无合约)",
    "url": "https://api.binance.us/api/v3/ping"
@@ -127,7 +127,7 @@
    "err": null,
    "bytes": null,
    "head": "{\n    error:The Amazon CloudFront distribution is configured to block access from your country\n}",
-   "ms": 150,
+   "ms": 135,
    "src": "bybit",
    "route": "api.bybit.com tickers linear",
    "url": "https://api.bybit.com/v5/market/tickers?category=linear"
@@ -137,7 +137,7 @@
    "err": null,
    "bytes": null,
    "head": "{\n    error:The Amazon CloudFront distribution is configured to block access from your country\n}",
-   "ms": 292,
+   "ms": 274,
    "src": "bybit",
    "route": "api.bytick.com tickers linear",
    "url": "https://api.bytick.com/v5/market/tickers?category=linear"
@@ -147,7 +147,7 @@
    "err": null,
    "bytes": null,
    "head": "{\n    error:The Amazon CloudFront distribution is configured to block access from your country\n}",
-   "ms": 36,
+   "ms": 87,
    "src": "bybit",
    "route": "api.bybit.com funding history",
    "url": "https://api.bybit.com/v5/market/funding/history?category=linear&symbol=BTCUSDT&limit=5"
@@ -157,7 +157,7 @@
    "err": null,
    "bytes": 17725,
    "head": "{\"universe\":[{\"szDecimals\":5,\"name\":\"BTC\",\"maxLeverage\":40,\"marginTableId\":56},{\"szDecimals\":4,\"name\":\"ETH\",\"maxLeverage\":25,\"marginTableId\":55},{\"szDecimals\":2",
-   "ms": 463,
+   "ms": 424,
    "src": "hyperliquid",
    "route": "api.hyperliquid.xyz info meta",
    "url": "https://api.hyperliquid.xyz/info"
@@ -166,8 +166,8 @@
    "http": 200,
    "err": null,
    "bytes": 524,
-   "head": "{\"code\":\"0\",\"data\":[{\"formulaType\":\"withRate\",\"fundingRate\":\"0.0000638561928633\",\"fundingTime\":\"1798502400000\",\"impactValue\":\"20000.0000000000000000\",\"instId\":\"",
-   "ms": 307,
+   "head": "{\"code\":\"0\",\"data\":[{\"formulaType\":\"withRate\",\"fundingRate\":\"0.0000326678282883\",\"fundingTime\":\"1798531200000\",\"impactValue\":\"20000.0000000000000000\",\"instId\":\"",
+   "ms": 265,
    "src": "okx",
    "route": "www.okx.com funding-rate",
    "url": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP"
@@ -176,8 +176,8 @@
    "http": 200,
    "err": null,
    "bytes": 165,
-   "head": "{\"jsonrpc\":\"2.0\",\"result\":{\"estimated_delivery_price\":48498.12,\"index_price\":48498.12},\"usIn\":1798483718609927,\"usOut\":1798483718610329,\"usDiff\":402,\"testnet\":f",
-   "ms": 151,
+   "head": "{\"jsonrpc\":\"2.0\",\"result\":{\"estimated_delivery_price\":48828.06,\"index_price\":48828.06},\"usIn\":1798512733230574,\"usOut\":1798512733230917,\"usDiff\":343,\"testnet\":f",
+   "ms": 230,
    "src": "deribit",
    "route": "www.deribit.com index",
    "url": "https://www.deribit.com/api/v2/public/get_index_price?index_name=btc_usd"
@@ -186,8 +186,8 @@
    "http": 200,
    "err": null,
    "bytes": 632,
-   "head": "[{\"symbol\":\"BTCUSDT\",\"fundingTime\":1798358400000,\"fundingRate\":\"0.00005067\",\"markPrice\":\"49578.30000000\",\"rateType\":\"Regular\"},{\"symbol\":\"BTCUSDT\",\"fundingTime\"",
-   "ms": 287,
+   "head": "[{\"symbol\":\"BTCUSDT\",\"fundingTime\":1798387200000,\"fundingRate\":\"-0.00001436\",\"markPrice\":\"49916.90000000\",\"rateType\":\"Regular\"},{\"symbol\":\"BTCUSDT\",\"fundingTime",
+   "ms": 214,
    "src": "binance",
    "route": "www fapi fundingRate",
    "url": "https://www.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&limit=5"
@@ -197,7 +197,7 @@
    "err": null,
    "bytes": 146033,
    "head": "[{\"symbol\":\"GTCUSDT\",\"adjustedFundingRateCap\":\"0.02000000\",\"adjustedFundingRateFloor\":\"-0.02000000\",\"fundingIntervalHours\":4,\"disclaimer\":false,\"updateTime\":179",
-   "ms": 232,
+   "ms": 338,
    "src": "binance",
    "route": "www fapi fundingInfo",
    "url": "https://www.binance.com/fapi/v1/fundingInfo"
@@ -205,9 +205,9 @@
   {
    "http": 200,
    "err": null,
-   "bytes": 1222872,
-   "head": "{\"timezone\":\"UTC\",\"serverTime\":1798450790493,\"futuresType\":\"U_MARGINED\",\"rateLimits\":[{\"rateLimitType\":\"REQUEST_WEIGHT\",\"interval\":\"MINUTE\",\"intervalNum\":1,\"lim",
-   "ms": 489,
+   "bytes": 1223006,
+   "head": "{\"timezone\":\"UTC\",\"serverTime\":1798510681185,\"futuresType\":\"U_MARGINED\",\"rateLimits\":[{\"rateLimitType\":\"REQUEST_WEIGHT\",\"interval\":\"MINUTE\",\"intervalNum\":1,\"lim",
+   "ms": 145,
    "src": "binance",
    "route": "www fapi exchangeInfo",
    "url": "https://www.binance.com/fapi/v1/exchangeInfo"
@@ -216,8 +216,8 @@
    "http": 200,
    "err": null,
    "bytes": 247,
-   "head": "[[1798477200000,\"48627.20000000\",\"48675.90000000\",\"48534.10000000\",\"48589.80000000\",\"0\",1798480799999,\"0\",3600,\"0\",\"0\",\"0\"],[1798480800000,\"48593.10000000\",\"486",
-   "ms": 213,
+   "head": "[[1798506000000,\"48917.80000000\",\"49261.67635962\",\"48812.67133333\",\"48957.98106447\",\"0\",1798509599999,\"0\",3600,\"0\",\"0\",\"0\"],[1798509600000,\"48942.60000000\",\"490",
+   "ms": 227,
    "src": "binance",
    "route": "www fapi markPriceKlines",
    "url": "https://www.binance.com/fapi/v1/markPriceKlines?symbol=BTCUSDT&interval=1h&limit=2"
@@ -226,8 +226,8 @@
    "http": 200,
    "err": null,
    "bytes": 69,
-   "head": "{\"symbol\":\"BTCUSDT\",\"openInterest\":\"118226.563\",\"time\":1798483717725}",
-   "ms": 212,
+   "head": "{\"symbol\":\"BTCUSDT\",\"openInterest\":\"118366.424\",\"time\":1798512728601}",
+   "ms": 232,
    "src": "binance",
    "route": "www fapi openInterest",
    "url": "https://www.binance.com/fapi/v1/openInterest?symbol=BTCUSDT"
@@ -235,9 +235,9 @@
   {
    "http": 200,
    "err": null,
-   "bytes": 375,
-   "head": "{\"closeTime\":1798483715409,\"count\":5047646,\"firstId\":8594511513,\"highPrice\":\"50297.70\",\"lastId\":8599559434,\"lastPrice\":\"48528.50\",\"lastQty\":\"0.018\",\"lowPrice\":\"",
-   "ms": 207,
+   "bytes": 372,
+   "head": "{\"closeTime\":1798512731196,\"count\":5179306,\"firstId\":8596330999,\"highPrice\":\"49299.90\",\"lastId\":8601510580,\"lastPrice\":\"48866.40\",\"lastQty\":\"0.006\",\"lowPrice\":\"",
+   "ms": 247,
    "src": "binance",
    "route": "www fapi ticker24hr",
    "url": "https://www.binance.com/fapi/v1/ticker/24hr?symbol=BTCUSDT"
@@ -245,9 +245,9 @@
   {
    "http": 200,
    "err": null,
-   "bytes": 558,
-   "head": "{\"symbol\":\"BTCUSDT\",\"priceChange\":\"-1625.15000000\",\"priceChangePercent\":\"-3.239\",\"weightedAvgPrice\":\"48787.63272143\",\"prevClosePrice\":\"50169.99000000\",\"lastPric",
-   "ms": 249,
+   "bytes": 555,
+   "head": "{\"symbol\":\"BTCUSDT\",\"priceChange\":\"423.86000000\",\"priceChangePercent\":\"0.875\",\"weightedAvgPrice\":\"48554.30454583\",\"prevClosePrice\":\"48457.70000000\",\"lastPrice\":",
+   "ms": 189,
    "src": "binance",
    "route": "www api v3 ticker24hr (spot)",
    "url": "https://www.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT"
@@ -256,8 +256,8 @@
    "http": 200,
    "err": null,
    "bytes": 367,
-   "head": "{\"lastUpdateId\":106185336514,\"bids\":[[\"48544.85000000\",\"4.87028000\"],[\"48544.84000000\",\"0.00022000\"],[\"48544.55000000\",\"0.00021000\"],[\"48544.10000000\",\"0.002000",
-   "ms": 879,
+   "head": "{\"lastUpdateId\":106202629247,\"bids\":[[\"48881.57000000\",\"3.63481000\"],[\"48881.56000000\",\"0.00132000\"],[\"48881.50000000\",\"0.09730000\"],[\"48881.15000000\",\"0.989970",
+   "ms": 573,
    "src": "binance",
    "route": "data-api.binance.vision depth",
    "url": "https://data-api.binance.vision/api/v3/depth?symbol=BTCUSDT&limit=5"
@@ -265,9 +265,9 @@
   {
    "http": 200,
    "err": null,
-   "bytes": 371,
-   "head": "[[1798329600000,\"49346.40000000\",\"50419.29000000\",\"48915.44000000\",\"49282.20000000\",\"15196.66303000\",1798415999999,\"755155652.05042230\",2674444,\"7473.20326000\",",
-   "ms": 624,
+   "bytes": 368,
+   "head": "[[1798416000000,\"49282.20000000\",\"49442.39000000\",\"47676.34000000\",\"49024.35000000\",\"19941.53217000\",1798502399999,\"968057262.99133670\",3218950,\"9731.06023000\",",
+   "ms": 532,
    "src": "binance",
    "route": "data-api.binance.vision klines",
    "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=2"
@@ -277,7 +277,7 @@
    "err": null,
    "bytes": null,
    "head": "{\n    error:The Amazon CloudFront distribution is configured to block access from your country\n}",
-   "ms": 93,
+   "ms": 239,
    "src": "bybit",
    "route": "api.bybit.nl tickers",
    "url": "https://api.bybit.nl/v5/market/tickers?category=linear&symbol=BTCUSDT"
@@ -287,7 +287,7 @@
    "err": null,
    "bytes": null,
    "head": "<!doctype html><html lang=zh-CN><meta charset=UTF-8><meta content=\"width=device-width,initial-scale=1\" name=viewport><title></title><style>*{margin:0;padding:0;",
-   "ms": 459,
+   "ms": 1333,
    "src": "bybit",
    "route": "api.bybit.kz tickers",
    "url": "https://api.bybit.kz/v5/market/tickers?category=linear&symbol=BTCUSDT"
@@ -297,7 +297,7 @@
    "err": null,
    "bytes": null,
    "head": "{\n    error:The Amazon CloudFront distribution is configured to block access from your country\n}",
-   "ms": 163,
+   "ms": 220,
    "src": "bybit",
    "route": "api.bybit.eu tickers",
    "url": "https://api.bybit.eu/v5/market/tickers?category=linear&symbol=BTCUSDT"
@@ -307,7 +307,7 @@
    "err": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)",
    "bytes": null,
    "head": null,
-   "ms": 209,
+   "ms": 192,
    "src": "bybit",
    "route": "api.bybit-tr.com tickers",
    "url": "https://api.bybit-tr.com/v5/market/tickers?category=linear&symbol=BTCUSDT"
@@ -317,7 +317,7 @@
    "err": null,
    "bytes": null,
    "head": "{\n    error:The Amazon CloudFront distribution is configured to block access from your country\n}",
-   "ms": 159,
+   "ms": 298,
    "src": "bybit",
    "route": "api.byhkbit.com tickers",
    "url": "https://api.byhkbit.com/v5/market/tickers?category=linear&symbol=BTCUSDT"
@@ -327,7 +327,7 @@
    "err": null,
    "bytes": null,
    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n<script type=\"text/javascript\"  ",
-   "ms": 9070,
+   "ms": 8911,
    "src": "bybit",
    "route": "api2.bybit.com tickers",
    "url": "https://api2.bybit.com/v5/market/tickers?category=linear&symbol=BTCUSDT"
@@ -337,7 +337,7 @@
    "err": null,
    "bytes": null,
    "head": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;bybit&#46;com&#",
-   "ms": 102,
+   "ms": 135,
    "src": "bybit",
    "route": "www.bybit.com/x-api tickers",
    "url": "https://www.bybit.com/x-api/v5/market/tickers?category=linear&symbol=BTCUSDT"
@@ -347,7 +347,7 @@
    "err": null,
    "bytes": 542,
    "head": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; cha",
-   "ms": 167,
+   "ms": 130,
    "src": "bybit",
    "route": "public.bybit.com listing",
    "url": "https://public.bybit.com/"
